@@ -163,15 +163,15 @@ export function bulkConfirmation(
 ): string {
   switch (action) {
     case 'forget-deck':
-      return `Put the whole ${deckName ?? 'chosen'} deck back to new for ${person} — their review history stays.`;
+      return `Put every card in the ${deckName ?? 'chosen'} deck back to new for ${person}. Their review history stays.`;
     case 'forget-all':
-      return `Put every Remembrall card back to new for ${person} — their review history stays.`;
+      return `Put every Remembrall card back to new for ${person}. Their review history stays.`;
     case 'unsuspend-all':
-      return `Return every put-away card to ${person}'s shelf — no schedule is otherwise changed.`;
+      return `Return every put-away card to ${person}'s shelf. No schedule is otherwise changed.`;
     case 'clear-leeches':
-      return `Clear every tricky flag for ${person} — the cards stay in their schedule.`;
+      return `Clear every tricky flag for ${person}. The cards stay in their schedule.`;
     case 'unbury-all':
-      return `Bring every buried card back for ${person} — every due date stays where it is.`;
+      return `Bring every buried card back for ${person}. Every due date stays where it is.`;
   }
 }
 
@@ -1165,7 +1165,7 @@ function SecretPanel({
     return (
       <aside className="card ad-card ad-reveal" role="status">
         <p className="label">Shown this once</p>
-        <h2>{flow.name}'s new password — shown this once</h2>
+        <h2>{flow.name}'s new password (shown once)</h2>
         <output className="ad-secret">{flow.secret}</output>
         <p className="meta">Once this panel closes, The Coven Hall cannot show it again.</p>
         <button className="ad-button ad-button-primary btn" type="button" onClick={onDismiss}>
@@ -1462,7 +1462,7 @@ function RemembrallArea() {
             How many verses she may MEET for the first time today. It lives here,
             beside the gate, because it is the same kind of choice and a
             grown-up's for the same reason: it is not a comfort setting, it is
-            how much scripture a child is handed. Zero is legitimate — a
+            how much scripture a child is handed. Zero is legitimate. A
             fortnight away, or a hard week. The server refuses it from anyone
             who is not a grown-up.
           */}
@@ -1919,7 +1919,7 @@ export function AgentTokenBindingDisplay({ token }: { token: AgentToken }) {
     <p className="ad-token-binding">
       {token.user_id && token.user_name
         ? `Bound to ${token.user_name}`
-        : 'Unbound — house key'}
+        : 'Unbound · house key'}
     </p>
   );
 }
@@ -2029,7 +2029,7 @@ function AgentKeysArea() {
         {notice ? <p className="ad-notice" aria-live="polite">{notice}</p> : null}
         <aside className="card ad-card ad-reveal" role="status">
           <p className="label">Shown this once</p>
-          <h2>Copy it now — The Coven Hall keeps only its fingerprint</h2>
+          <h2>Copy it now. The Coven Hall keeps only its fingerprint</h2>
           <output className="ad-secret ad-token">{revealed}</output>
           <div className="ad-actions">
             <button className="ad-button ad-button-primary btn" type="button" onClick={copyToken}>Copy the key</button>

@@ -18,10 +18,20 @@ export const MEMES: Meme[] = [
   { id: 'recon', side: 'warlord', scene: 'moon', setup: 'Every plan is perfect until 2 a.m.', punch: 'Then it is snacks, adapt, improvise.' },
   { id: 'coffee-rule', side: 'both', scene: 'kettle', setup: 'One pot, two people, zero arguments.', punch: 'House rule: whoever is up first makes it. Whoever is up second says thank you.' },
   { id: 'two-altars', side: 'both', scene: 'candle', setup: 'His side of the room: a flag, a range bag, one lamp.', punch: 'Her side: candles, a deck of cards, a bowl of salt. Somehow it looks planned.' },
+  { id: 'one-card', side: 'witch', scene: 'candle', setup: 'Pulled one card for clarity.', punch: 'Pulled six more. Clarity is still loading.' },
+  { id: 'moon-jars', side: 'witch', scene: 'moon', setup: 'Full Moon tonight.', punch: 'Every jar in the house is on the windowsill. Including the pickles.' },
+  { id: 'cat-deck', side: 'witch', scene: 'cat', setup: 'Shuffled the deck for a reading.', punch: 'The cat lay down on it. That is the reading.' },
+  { id: 'herb-shelf', side: 'witch', scene: 'kettle', setup: 'Bought one jar of mugwort.', punch: 'The pantry is half herbs now and nobody can find the salt.' },
+  { id: 'packing', side: 'warlord', scene: 'alarm', setup: 'Packed for two nights away.', punch: 'Three flashlights, a first-aid kit, a spare charger. One pair of socks.' },
+  { id: 'door-seat', side: 'warlord', scene: 'moon', setup: 'Table for two, please.', punch: 'Back to the wall, eyes on the door, orders the same thing as last time.' },
+  { id: 'eighteen-hundred', side: 'warlord', scene: 'alarm', setup: 'What time is dinner?', punch: 'He says 1800. She says six. Same dinner.' },
+  { id: 'knees', side: 'warlord', scene: 'kettle', setup: 'Stood up from the couch.', punch: 'The knees made a noise. Nobody comments on the knees.' },
+  { id: 'thermostat', side: 'both', scene: 'cat', setup: 'She sets it to 74. He sets it to 68.', punch: 'The cat sleeps on the vent and wins.' },
+  { id: 'two-colors', side: 'both', scene: 'candle', setup: 'His candles are black. Hers are pink.', punch: 'The altar has both and it looks like it was always meant to.' },
   { id: 'retro-text', side: 'both', scene: 'moon', setup: 'Mercury retrograde.', punch: 'The phone: "Send it?" Everyone with a pulse: "Read it again."' },
 ];
 
-function SceneArt({ scene }: { scene: Scene }): ReactElement {
+export function SceneArt({ scene }: { scene: Scene }): ReactElement {
   switch (scene) {
     case 'cat': return (
       <svg className="meme-art" viewBox="0 0 220 120" aria-hidden="true">
@@ -52,6 +62,13 @@ function SceneArt({ scene }: { scene: Scene }): ReactElement {
         <g className="m-moon"><circle cx="110" cy="62" r="34" /><path d="M96 54 q4 -6 10 -2 M118 74 q6 4 10 -2" /><path d="M96 78 q14 8 28 0" /></g>
       </svg>);
   }
+}
+
+/** Wall quips: Daddy gets the warlord lines, Little One the witch lines, both share the house ones. Same pick all day, then it moves on. */
+export function quipFor(who: 'daddy' | 'littleone', day: string, turn = 0): Meme {
+  const pool = MEMES.filter((m) => m.side === (who === 'daddy' ? 'warlord' : 'witch') || m.side === 'both');
+  const dayNo = Math.floor(new Date(day + 'T12:00:00Z').getTime() / 864e5);
+  return pool[(((dayNo * 3 + turn + (who === 'daddy' ? 0 : 5)) % pool.length) + pool.length) % pool.length]!;
 }
 
 /** One meme a day, matched to whoever is looking (Little One: witch + shared, Daddy: warlord + shared, anyone else: all). A tap shows the next one. */

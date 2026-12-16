@@ -1025,7 +1025,7 @@ function ComposeView({
     }
     if (!ownsActiveCapture || session.lifecycle.discarded || !mountedRef.current) return;
     if (chunks.length === 0) {
-      setNotice('your raven could not hear that voice — please try once more');
+      setNotice('your raven could not hear that voice. Please try once more');
       return;
     }
 
@@ -1140,7 +1140,7 @@ function ComposeView({
       };
       recorder.onerror = () => {
         if (mountedRef.current) {
-          setNotice('your raven could not hear that voice — please try once more');
+          setNotice('your raven could not hear that voice. Please try once more');
         }
         stopRecording(true);
       };
@@ -1161,7 +1161,7 @@ function ComposeView({
       stream?.getTracks().forEach((track) => track.stop());
       if (mountedRef.current) {
         setRecording(false);
-        setNotice('your microphone did not open — please ask a grown-up to check it');
+        setNotice('your microphone did not open. Please ask a grown-up to check it');
       }
     } finally {
       startingRecordingRef.current = false;
@@ -1414,7 +1414,7 @@ function ComposeView({
       keyboardDrawingRef.current = gesture.accepted;
       inkGestureAcceptedRef.current = gesture.accepted;
       if (gesture.accepted) setStrokes(gesture.strokes);
-      else setNotice('The parchment is full — this letter is ready to fly.');
+      else setNotice('The parchment is full. This letter is ready to fly.');
       return;
     }
     if (event.key === 'Escape') {
@@ -1440,7 +1440,7 @@ function ComposeView({
       keyboardDrawingRef.current = gesture.accepted;
       inkGestureAcceptedRef.current = gesture.accepted;
       if (!gesture.accepted) {
-        setNotice('The parchment is full — this letter is ready to fly.');
+        setNotice('The parchment is full. This letter is ready to fly.');
       }
       return gesture.strokes;
     });
@@ -1509,7 +1509,7 @@ function ComposeView({
     const id = `text_${crypto.randomUUID()}`;
     const next = createPositionedTextBox(textBoxes, point, id);
     if (next === textBoxes) {
-      setNotice('The parchment is full — this letter is ready to fly.');
+      setNotice('The parchment is full. This letter is ready to fly.');
       return;
     }
     setTextBoxes(next);
@@ -1719,7 +1719,7 @@ function ComposeView({
                     )) {
                       element.style.height = `${previousHeight}px`;
                       element.value = box.text;
-                      setNotice('The parchment is full — this letter is ready to fly.');
+                      setNotice('The parchment is full. This letter is ready to fly.');
                       return;
                     }
                     element.style.height = `${nextHeight}px`;
@@ -1976,7 +1976,7 @@ function ComposeView({
 
           <p className="ow-disclosure">
             <b>Mommy and Daddy can read the post.</b>{' '}
-            That is the house rule, said out loud — the ravens keep everything else to themselves.
+            That is the house rule, said out loud. The ravens keep everything else to themselves.
           </p>
           {notice ? <p className="ow-error" aria-live="polite">{notice}</p> : null}
           <button className="cta ow-compose-send" type="submit" disabled={!ready}>
@@ -2253,9 +2253,9 @@ function OutboxView({
     if (letter.status === 'flying') {
       return letter.audience === 'everyone'
         ? 'Flying to everyone…'
-        : `Flying to ${owleryAudienceName(letter.audience, roster)} — ${owleryCarrierName(letter.carried_by)} has her ways`;
+        : `Flying to ${owleryAudienceName(letter.audience, roster)} · ${owleryCarrierName(letter.carried_by)} has her ways`;
     }
-    if (letter.status === 'landed') return `Landed ${letter.landed} — still sealed`;
+    if (letter.status === 'landed') return `Landed ${letter.landed}, still sealed`;
     if (letter.status === 'opened') return `Opened ${letter.opened_day}`;
     return 'Sent to everyone';
   }
@@ -2765,7 +2765,7 @@ export function Owlery({ me }: { me: Person }) {
               <div className="ow-name">{mailbox.owl.name}</div>
               <div className="ow-status">
                 {mailbox.owl_away ? (
-                  <><b>Away</b> — flying your letter to {mailbox.flying_to}.</>
+                  <><b>Away</b>, flying your letter to {mailbox.flying_to}.</>
                 ) : (
                   <><b>Home.</b> Ready to fly.</>
                 )}
@@ -2802,7 +2802,7 @@ export function Owlery({ me }: { me: Person }) {
               </div>
               {notice ? <p className="ow-error" aria-live="polite">{notice}</p> : null}
               {cornerCopy.small ? <p className="ow-care-note">{cornerCopy.small}</p> : null}
-              <p className="ow-care-jar">🫙 The treat jar is full — it always is.</p>
+              <p className="ow-care-jar">🫙 The treat jar is full. It always is.</p>
               <div className="ow-care-shelf">
                 <p className="label">Trinket shelf</p>
                 {mailbox.care.trinkets.earned.length > 0 ? (

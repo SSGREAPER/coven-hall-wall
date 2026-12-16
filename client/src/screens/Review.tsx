@@ -435,7 +435,7 @@ export function Review({ onLeave }: { onLeave: () => void }) {
         <ReviewMasthead onLeave={onLeave} sub={reviewSub(card, done, done + total)} />
 
         {/*
-          Once per sitting, before her first answer — for the same reason: `at`
+          Once per sitting, before her first answer. For the same reason: `at`
           is 0 on every card now, and a gentle welcome repeated forty times is
           not gentle.
         */}
@@ -444,7 +444,7 @@ export function Review({ onLeave }: { onLeave: () => void }) {
           // sentence that does not read as a telling-off. The scheduler is
           // allowed to be behind; she should not be made to feel it.
           <p className="work-caption catchup">
-            You have been away — here is a gentle start. {day.backlog} more are waiting, and they
+            You have been away. Here is a gentle start. {day.backlog} more are waiting, and they
             will come a few at a time.
           </p>
         ) : null}
@@ -534,7 +534,7 @@ export function restingLine(
     return 'The day\'s studying is done. The rest keeps till tomorrow.';
   }
   if (day && day.backlog > 0) {
-    return `${day.backlog} more are still waiting. They will come to you a few at a time — no rush.`;
+    return `${day.backlog} more are still waiting. They will come to you a few at a time. No rush.`;
   }
   if (day && day.growing > 0) {
     return 'Some verses are still growing. Their next levels will come when they are ready.';
@@ -542,5 +542,5 @@ export function restingLine(
   if (day && day.waiting > 0) {
     return 'The rest of today\'s passages are resting until tomorrow, so you meet them fresh.';
   }
-  return done ? 'Come back tomorrow — the rest is resting.' : 'Everything is resting until it is ready.';
+  return done ? 'Come back tomorrow. The rest is resting.' : 'Everything is resting until it is ready.';
 }

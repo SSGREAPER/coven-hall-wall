@@ -67,7 +67,7 @@ export function Stats({ me }: { me: Person }) {
           {r.all.retention === null ? (
             <p className="meta">
               Nothing has come back round yet. This fills in once verses start returning after a
-              real gap — a card answered ten minutes after you first met it says nothing about
+              real gap. A card answered ten minutes after you first met it says nothing about
               whether you will have it in a month, so those are deliberately not counted.
             </p>
           ) : (
@@ -93,7 +93,7 @@ export function Stats({ me }: { me: Person }) {
               </div>
               <p className="meta">
                 Of {plural(r.all.reviewed, 'verse')} that came back, {r.all.passed} were
-                remembered. Only <i>Again</i> counts as forgetting — <i>Hard</i> is a pass that hurt,
+                remembered. Only <i>Again</i> counts as forgetting. <i>Hard</i> is a pass that hurt,
                 which is what <i>Hard</i> is for.
               </p>
             </>
@@ -118,13 +118,13 @@ export function Stats({ me }: { me: Person }) {
           </div>
           <div className="row stats-legend">
             <span className="pill due">yours</span>
-            <span className="pill">the whole house</span>
+            <span className="pill">everyone</span>
             <span className="grow" />
             <span className="meta">busiest day: {peak}</span>
           </div>
           <p className="meta">
             Anything already overdue sits on today, because that is where it actually is. The house
-            line is why your due dates get nudged — nobody wants the evening where all six of you
+            line is why your due dates get nudged. Nobody wants the evening where all six of you
             have forty cards, and that is exactly the evening devotions happens.
           </p>
         </div>
@@ -162,7 +162,7 @@ export function Stats({ me }: { me: Person }) {
               </div>
             ))}
             <p className="meta">
-              Nothing has been hidden or suspended — these verses are still in the rotation. They
+              Nothing has been hidden or suspended. These verses are still in the rotation. They
               are here because the answer to a child stuck on one passage is a person, not a
               scheduler.
             </p>
@@ -228,7 +228,7 @@ export function Stats({ me }: { me: Person }) {
             })}
           </div>
           <p className="meta">
-            Tap a day to make it lighter. Work does not disappear — it moves a day or two either
+            Tap a day to make it lighter. Work does not disappear. It moves a day or two either
             side, inside the wobble the scheduler already allows, so no interval is distorted. All
             seven start normal on purpose: in this house Sunday might be the heaviest scripture day
             rather than the lightest.

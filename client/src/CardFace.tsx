@@ -209,7 +209,7 @@ function ScrambleFace({
     return (
       <div className="scramble-preview">
         <p className="scramble-readonly" role="note">
-          Read-only preview — slips move during review.
+          Read-only preview. Slips move during review.
         </p>
         {shown ? (
           <p className="verse">{card.answer}</p>

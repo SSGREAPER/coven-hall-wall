@@ -295,3 +295,16 @@ html.wall-doc body::before { z-index: 0; }
 .wall-quest-list li[data-done="true"] b { text-decoration: line-through; color: var(--ink-2); }
 .wall-quest-mark { color: var(--etch-gold); flex: none; }
 .wall-quest-list small { margin-left: auto; color: var(--silver-ink); font-size: 16px; }
+
+/* ---- wall quip beat: Daddy in iron and black, Little One in pink ---- */
+.wall-quip-body, .wall-omen-body { display: flex; flex-direction: column; gap: 6px; flex: 1; min-height: 0; animation: wall-fade .7s ease both; }
+.wall-quip-body { justify-content: center; text-align: center; }
+.wall-quip .meme-art { width: auto; height: 84px; margin: 0 auto 4px; }
+.wall-quip .meme-setup { margin: 0; font-size: 20px; color: var(--on-bg-2); }
+.wall-quip .meme-punch { margin: 0; font-size: 23px; line-height: 1.25; font-weight: 600; }
+.wall-quip[data-who="daddy"] { border-left: 4px solid #8d949b; background-image: linear-gradient(160deg, rgba(10,10,12,.55), rgba(40,42,46,.35)); }
+.wall-quip[data-who="daddy"] .wall-label { color: #c9ced4; }
+.wall-quip[data-who="littleone"] { border-left: 4px solid #e04fae; background-image: linear-gradient(160deg, rgba(60,8,40,.45), rgba(20,6,14,.35)); }
+.wall-quip[data-who="littleone"] .wall-label { color: #ff8fca; }
+@keyframes wall-fade { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .wall-quip-body, .wall-omen-body { animation: none; } }

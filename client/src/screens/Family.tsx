@@ -37,12 +37,12 @@ export function familySendState(
     return { kind: 'disabled', label: 'The Grimoire is opening…' };
   }
   if (state.kind === 'failed') {
-    return { kind: 'disabled', label: 'The Grimoire could not open — try again soon' };
+    return { kind: 'disabled', label: 'The Grimoire could not open. Try again soon' };
   }
   if (state.mailbox.owl && state.mailbox.owl_away) {
     return {
       kind: 'disabled',
-      label: `${state.mailbox.owl.name} is out carrying a letter — back soon`,
+      label: `${state.mailbox.owl.name} is out carrying a letter. Back soon`,
     };
   }
   return { kind: 'send', label: '✉ Send a letter' };

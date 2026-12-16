@@ -644,10 +644,10 @@ function recordAttempt(db: DB, userId: string | null, ip: string, ok: boolean): 
 function reserveAttempt(db: DB, user: User | null, ip: string): number {
   return db.transaction(() => {
     if (failuresSince(db, 'ip', ip) >= MAX_FAILS_PER_IP) {
-      throw tooMany('too many tries from this device — wait a few minutes');
+      throw tooMany('too many tries from this device. Wait a few minutes');
     }
     if (user && failuresSince(db, 'user_id', user.id) >= MAX_FAILS_PER_USER) {
-      throw tooMany(`too many tries — ${user.name} is locked out for a few minutes`);
+      throw tooMany(`too many tries. ${user.name} is locked out for a few minutes`);
     }
     return recordAttempt(db, user?.id ?? null, ip, false);
   })();

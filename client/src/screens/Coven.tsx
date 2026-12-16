@@ -124,31 +124,36 @@ function WheelCard({ o, title }: { o: Omens; title: string }) {
 }
 
 function SpiritCard({ o }: { o: Omens }) {
-  const s = o.spirit; const el = s.element;
+  const s = o.spirit; const el = s.element; const g = s.deity;
+  const cap = (t: string) => t.charAt(0).toUpperCase() + t.slice(1);
+  const sources = [...g.sources, ...s.spirit.sources, ...s.day.sources, ...el.sources, ...s.tradition.sources].filter((x, i, a) => a.findIndex((y) => y.id === x.id) === i);
   return (
-    <section className="card coven-spirit" data-element={el.key} aria-label="Spirit, element and tradition of the day">
-      <h2 className="label">Spirit of the day</h2>
-      <p className="coven-big">{s.spirit.name} <span className="coven-quiet">· {s.spirit.tradition}</span></p>
-      <p>{s.spirit.domain.charAt(0).toUpperCase() + s.spirit.domain.slice(1)}.</p>
-      <p className="coven-quiet">{s.planet}'s day: {s.spirit.linkNote}.{s.others.length ? ' Also keeping this day: ' + s.others.map((x) => x.name + ' (' + x.tradition + ')').join(', ') + '.' : ''}</p>
+    <section className="card coven-spirit" data-element={el.key} aria-label="Deity, day, element and tradition">
+      <h2 className="label">Deity of the day</h2>
+      <p className="coven-big">{g.name} <span className="coven-quiet">· {g.tradition}</span></p>
+      <p>{cap(g.domain)}.</p>
+      <p className="coven-quiet">{g.note}</p>
+      <SealDivider />
+      <h3>{s.planet}'s day</h3>
+      <p>{cap(s.day.intent)}. {s.spirit.name} ({s.spirit.tradition}): {s.spirit.linkNote}.</p>
+      <p className="coven-quiet">Colours {s.day.colors.join(', ')} · crystals {s.day.crystals.join(', ')} · herbs {s.day.herbs.join(', ')}</p>
       <SealDivider />
       <div className="coven-element">
         <ElementSigil element={el.key} size={52} />
         <div>
           <h3>Element of the day: {el.name}</h3>
-          <p className="coven-quiet">{el.because.charAt(0).toUpperCase() + el.because.slice(1)}.</p>
+          <p className="coven-quiet">{cap(el.because)}.</p>
           <p>{el.practice}</p>
-          <p className="coven-quiet">{el.direction} · {el.colors.join(', ')}{el.herbs.length ? ' · herbs: ' + el.herbs.join(', ') : ''} · stones: {el.stones.join(', ')}</p>
+          <p className="coven-quiet">{el.direction} · {el.colors.join(', ')}{el.herbs.length ? ' · herbs ' + el.herbs.join(', ') : ''} · stones {el.stones.join(', ')}</p>
         </div>
       </div>
       <SealDivider />
       <h3>Tradition spotlight: {s.tradition.name}</h3>
       <p>{s.tradition.line}</p>
       <p className="coven-quiet">{s.tradition.where}. {s.tradition.caveat}</p>
-      <details className="coven-sources"><summary>Where this comes from</summary>
-        <p className="coven-quiet">{el.note}</p>
-        <p className="coven-quiet">Herb correspondences follow Scott Cunningham; stones are modern convention with no ancient basis; weekday rulers are the classical planetary week.</p>
-        <ul>{[...s.spirit.sources, ...el.sources, ...s.tradition.sources].filter((x, i, a) => a.findIndex((y) => y.id === x.id) === i).map((x) => <li key={x.id}>{x.text}</li>)}</ul>
+      <details className="coven-sources"><summary>Sources</summary>
+        <p className="coven-quiet">Herbs follow Scott Cunningham. Stones are modern convention, not ancient. Weekday rulers are the classical planetary week.</p>
+        <ul>{sources.map((x) => <li key={x.id}>{x.text}</li>)}</ul>
       </details>
     </section>
   );

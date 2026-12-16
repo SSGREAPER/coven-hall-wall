@@ -207,8 +207,8 @@
   --crimson:     #5c0a0a;
   --blood:       #8b0000;
   --bone:        #e8dcc8;
-  --daddy-tone: #c1121f;   /* the warlord's accent: bright ember steel-red */
-  --littleone-tone:  #b04a6b;   /* the witch's accent: wine-rose, still inside red */
+  --daddy-tone: #8d949b;   /* Daddy: iron on black, matching his black profile on the frame */
+  --littleone-tone: #e04fae;   /* Little One: pink, matching her pink profile on the frame */
 }
 
 /* ---------------- HALLOWEEN ---------------- */
@@ -510,25 +510,25 @@
 :root { --coven-black: #0a0a0a; --coven-sun: #e8c98a; }
 
 /* ---- Per-person identity (set on <html data-person> by App.tsx) -------------------------------
-   Daddy = warlord veteran: harder ember red with iron/steel as the small-highlight metal.
-   Little One  = witch: wine-crimson with rose and moon-bone. Both stay inside black / blood red / crimson. */
-:root[data-person="daddy"]:not([data-theme="halloween"]):not([data-theme^="christmas"]) {
-  --accent: #a31212;
-  --accent-ink: #ff5f52;
-  --accent-2: #4a0707;
+   Daddy = warlord veteran: black and iron, with a thin ember-red glow.
+   Little One = witch: pink on black, with rose and moon-bone. */
+:root[data-person="daddy"]:not([data-theme="halloween"]) {
+  --accent: #5c636b;
+  --accent-ink: #c9ced4;
+  --accent-2: #1a1c20;
   --gold: #7f8991;
   --gold-ink: #b4bec6;
-  --glow: rgba(214, 40, 30, .30);
-  --glow-2: rgba(163, 18, 18, .34);
+  --glow: rgba(180, 190, 200, .16);
+  --glow-2: rgba(163, 18, 18, .26);
 }
-:root[data-person="littleone"]:not([data-theme="halloween"]):not([data-theme^="christmas"]) {
-  --accent: #7a0f33;
-  --accent-ink: #f08aa6;
-  --accent-2: #3d0a24;
-  --gold: #a89a82;
-  --gold-ink: #d9cdb6;
-  --glow: rgba(226, 96, 140, .26);
-  --glow-2: rgba(122, 15, 51, .34);
+:root[data-person="littleone"]:not([data-theme="halloween"]) {
+  --accent: #b02a78;
+  --accent-ink: #ff8fca;
+  --accent-2: #3d0a2a;
+  --gold: #c9a3b8;
+  --gold-ink: #f0d3e2;
+  --glow: rgba(240, 100, 180, .26);
+  --glow-2: rgba(176, 42, 120, .32);
 }
 
 /* Goth layer: etched metals, element accents and the smoke tint. Small accents only; the ground stays black and blood red. */

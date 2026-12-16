@@ -406,12 +406,12 @@ function filteredAudit(db: DB, url: URL): AuditRow[] {
 
 function scopeOptions() {
   const labels = new Map<string, string>([
-    ['core:read', 'The Coven Hall (core) — read'],
-    ['core:write', 'The Coven Hall (core) — write'],
+    ['core:read', 'The Coven Hall (core) · read'],
+    ['core:write', 'The Coven Hall (core) · write'],
   ]);
   for (const module of MODULES) {
-    labels.set(`${module.id}:read`, `${module.title} — read`);
-    labels.set(`${module.id}:write`, `${module.title} — write`);
+    labels.set(`${module.id}:read`, `${module.title} · read`);
+    labels.set(`${module.id}:write`, `${module.title} · write`);
   }
   // The keeper-by-proxy scopes are enumerated by hand in `auth.ts`, so their
   // labels are written by hand here — one line each, beside the scope that

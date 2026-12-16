@@ -270,7 +270,7 @@ export function calendarSync(input: {
   if (input.stale) {
     return {
       kind: 'stale',
-      text: `last checked ${clockLabel(input.synced_at, input.tz)} — may be out of date`,
+      text: `last checked ${clockLabel(input.synced_at, input.tz)}. May be out of date`,
     };
   }
   return { kind: 'fresh', text: `synced ${agoLabel(input.synced_at, input.now)}` };
@@ -278,7 +278,7 @@ export function calendarSync(input: {
 
 export function feedStateNote(feed: CalendarFeed): string | null {
   if (feed.state === 'paused') return 'paused';
-  if (feed.state === 'disconnected') return 'disconnected — the Keeper can reconnect it';
+  if (feed.state === 'disconnected') return 'disconnected. The Keeper can reconnect it';
   if (feed.state === 'not_connected') return 'not connected yet';
   if (feed.stale) return 'may be out of date';
   return null;
@@ -344,7 +344,7 @@ export function DayCell({
       data-outside={outside ? 'true' : 'false'}
       data-today={day === today ? 'true' : 'false'}
       aria-pressed={selected === day}
-      aria-label={`${heading}${day === today ? ' · today' : ''} — ${events.length === 0 ? 'nothing on' : plural(events.length, 'event')}`}
+      aria-label={`${heading}${day === today ? ' · today' : ''} · ${events.length === 0 ? 'nothing on' : plural(events.length, 'event')}`}
       onClick={() => onOpen(day)}
     >
       <span className="cal-cell-date" aria-hidden="true">
@@ -639,7 +639,7 @@ export function CalendarView({
                     data-cal-day={day}
                     data-today={day === today ? 'true' : 'false'}
                     aria-pressed={selected === day}
-                    aria-label={`${heading}${day === today ? ' · today' : ''} — ${events.length === 0 ? 'nothing on' : plural(events.length, 'event')}`}
+                    aria-label={`${heading}${day === today ? ' · today' : ''} · ${events.length === 0 ? 'nothing on' : plural(events.length, 'event')}`}
                     onClick={() => onOpenDay(day)}
                     key={day}
                   >

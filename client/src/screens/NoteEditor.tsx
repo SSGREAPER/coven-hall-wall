@@ -16,9 +16,9 @@ import { Masthead } from '../ui.tsx';
 
 const KINDS: { id: NoteKind; label: string; blurb: string }[] = [
   { id: 'basic', label: 'Basic', blurb: 'a question on the front, an answer on the back' },
-  { id: 'basic_reversed', label: 'Both ways', blurb: 'asks it forwards and backwards — two cards' },
+  { id: 'basic_reversed', label: 'Both ways', blurb: 'asks it forwards and backwards (two cards)' },
   { id: 'cloze', label: 'Fill the blank', blurb: 'hide a word inside a sentence' },
-  { id: 'verse', label: 'Verse', blurb: 'scripture — reference, text, and blanks made for you' },
+  { id: 'verse', label: 'Verse', blurb: 'scripture: reference, text, and blanks made for you' },
 ];
 
 type MediaFace = 'front' | 'back';
@@ -47,9 +47,9 @@ export function illustrationFailureMessage(outcome: AiImageOutcome): string {
     case 'unavailable':
       return "The paints aren't out today.";
     case 'cap':
-      return "That's enough painting for today — the dial is on the Keeper's Desk.";
+      return "That's enough painting for today. The dial is on the Keeper's Desk.";
     case 'failed':
-      return "The paint didn't take — try a different prompt.";
+      return "The paint didn't take. Try a different prompt.";
   }
 }
 
@@ -266,7 +266,7 @@ export function NoteEditor({
 
   return (
     <div className="touch">
-      <Masthead title={note ? 'Edit a card' : 'A new card'} sub={note ? 'everyone sees this change' : 'shared with the whole house'} />
+      <Masthead title={note ? 'Edit a card' : 'A new card'} sub={note ? 'everyone sees this change' : 'shared with everyone in the house'} />
 
       {previewCards?.length ? (
         <div className="pad">
@@ -368,7 +368,7 @@ export function NoteEditor({
             style={{ marginTop: 0 }}
             value={tags}
             onChange={(e) => setTags(e.target.value)}
-            placeholder="optional — japanese food"
+            placeholder="optional, like Japanese food"
           />
         </div>
 

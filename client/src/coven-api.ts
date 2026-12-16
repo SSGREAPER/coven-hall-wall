@@ -22,8 +22,10 @@ export type Spirit = {
   others: { name: string; tradition: string; link: string }[];
   element: { key: 'earth' | 'air' | 'fire' | 'water' | 'spirit'; because: string; name: string; sigil: string; direction: string; colors: string[]; tool: string; signs: string[]; quality: string; herbs: string[]; stones: string[]; practice: string; note: string; sources: SourceRef[] };
   tradition: { id: string; name: string; where: string; line: string; caveat: string; sources: SourceRef[] };
+  deity: { name: string; tradition: string; domain: string; note: string; sources: SourceRef[] };
+  day: { colors: string[]; crystals: string[]; herbs: string[]; intent: string; sources: SourceRef[] };
 };
-export type SpiritBrief = { name: string; tradition: string; element: string; elementKey: 'earth' | 'air' | 'fire' | 'water' | 'spirit'; sigil: string; planet: string; traditionName: string };
+export type SpiritBrief = { deity: string; deityTradition: string; name: string; tradition: string; element: string; elementKey: 'earth' | 'air' | 'fire' | 'water' | 'spirit'; sigil: string; planet: string; traditionName: string };
 export type Wheel = { at: string; sun: number; moon: number; planets: { name: string; lon: number; retro: boolean }[] };
 export type Omens = {
   day: string; today: string; zone: string;

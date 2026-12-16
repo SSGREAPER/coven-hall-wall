@@ -289,7 +289,7 @@ export function GrowingPassages({
         {growing.map((passage) => {
           const progress = growingLevelProgress(passage);
           const progressText =
-            `Level ${passage.level} of ${passage.max_level} — growing; ` +
+            `Level ${passage.level} of ${passage.max_level} , growing; ` +
             `${progress.percent}% filled`;
           return (
             <li key={passage.passage_key}>
@@ -345,9 +345,9 @@ export function DeckStudyRows({
           type="button"
           key={deck.id}
           onClick={() => go(deckReviewHref(deck.id))}
-          aria-label={`${deck.name} — ${formatDeckStudy(deck)}`}
+          aria-label={`${deck.name} · ${formatDeckStudy(deck)}`}
         >
-          <span className="name">{`${deck.name} — `}</span>
+          <span className="name">{`${deck.name} · `}</span>
           <span className="meta">{formatDeckStudy(deck)}</span>
         </button>
       ))}

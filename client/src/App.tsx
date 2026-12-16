@@ -258,7 +258,7 @@ export function App() {
   const [moreOpen, setMoreOpen] = useState(false);
   // Coven Hall: each adult wears their own accent (see coven.css [data-person]).
   useEffect(() => {
-    const who = (me?.username ?? me?.name ?? '').toLowerCase();
+    const who = (me?.username ?? me?.name ?? '').toLowerCase().replace(/[^a-z]/g, '');
     if (who) document.documentElement.dataset.person = who; else delete document.documentElement.dataset.person;
   }, [me]);
   const [season, setSeason] = useState<SeasonPayload>(() => seasonFromDocument());

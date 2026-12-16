@@ -148,7 +148,7 @@ export function CalendarKeeperView({
   const empty = nothingConfigured(state);
   return (
     <main className="cal-keeper">
-      <Masthead title="The Almanac" sub="the Keeper's desk — two feeds, read only" />
+      <Masthead title="The Almanac" sub="the Keeper's desk · two feeds, read only" />
       <div className="cal-keeper-stack">
         {notice ? <p className="cal-keeper-notice" role="status">{notice}</p> : null}
         {empty ? (
@@ -191,7 +191,7 @@ export function CalendarKeeperUnavailable({
 }) {
   return (
     <main className="cal-keeper">
-      <Masthead title="The Almanac" sub="the Keeper's desk — two feeds, read only" />
+      <Masthead title="The Almanac" sub="the Keeper's desk · two feeds, read only" />
       <div className="cal-keeper-stack">
         {loaded ? (
           <>

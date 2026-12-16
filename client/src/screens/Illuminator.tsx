@@ -315,13 +315,13 @@ export function IlluminatorView({
   const paintPromptField = (
     <label className="il-paint-prompt">
       <span className="il-paint-prompt-label">
-        Paint it your way — your words go to the painter exactly as written
+        Paint it your way: your words go to the painter exactly as written
       </span>
       <input
         type="text"
         maxLength={300}
         value={paintPrompt}
-        placeholder="any picture that will make this verse stick — cartoon, photo, anything"
+        placeholder="any picture that will make this verse stick: cartoon, photo, anything"
         disabled={busy || phase === 'approved'}
         onChange={(event) => onPaintPrompt(event.target.value)}
       />
@@ -387,7 +387,7 @@ export function IlluminatorView({
                 </>
               ) : (
                 <>
-                  ✦ This passage is new — no existing cards for{' '}
+                  ✦ This passage is new. No existing cards for{' '}
                   <strong>{displayedPassage.canonical}</strong> under any
                   spelling.
                 </>
@@ -406,7 +406,7 @@ export function IlluminatorView({
               {plural(active.length, 'card')} · {plural(kinds, 'kind')}
             </p>
             <p className="il-provenance">
-              Scripture is word-perfect from the family Bible — the models only
+              Scripture is word-perfect from the family Bible. The models only
               wrote the questions and the picture.
             </p>
             <button
@@ -512,7 +512,7 @@ export function IlluminatorView({
                     aria-label={
                       learner.member
                         ? learner.name
-                        : `${learner.name}. Not studying this deck yet — she joins from her own shelf, not here`
+                        : `${learner.name}. Not studying this deck yet. She joins from her own shelf, not here`
                     }
                     disabled={!learner.member || busy || phase === 'approved'}
                     onClick={() => onToggleLearner(learner.id, !learner.checked)}
@@ -522,7 +522,7 @@ export function IlluminatorView({
                   </button>
                   {!learner.member ? (
                     <small className="il-learner-note">
-                      Not studying this deck yet — she joins from her own shelf,
+                      Not studying this deck yet. She joins from her own shelf,
                       not here
                     </small>
                   ) : null}
