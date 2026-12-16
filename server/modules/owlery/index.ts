@@ -416,7 +416,7 @@ export function sendLetter(
   if (!owl) throw badRequest('choose your owl first');
   if (owlAway(db, sender, at)) {
     throw badRequest(
-      `${owl.name} is still away — she can carry the next letter when she's home`,
+      `${owl.name} is still away. She can carry the next letter when she's home`,
     );
   }
 

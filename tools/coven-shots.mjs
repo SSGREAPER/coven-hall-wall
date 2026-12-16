@@ -42,7 +42,7 @@ const tab = (label) => `[...document.querySelectorAll('.coven-tab')].find(b=>b.t
 const DESK = { w: 1280, h: 800, mobile: false, dpr: 1 }, PHONE = { w: 400, h: 860, mobile: true, dpr: 2 }, WALL = { w: 1920, h: 1080, mobile: false, dpr: 1 };
 const jobs = [
   ['wall-panel-1920x1080', '/panel', WALL, 5000],
-  ['wall-panel-1280x720', '/panel', { w: 1280, h: 720, mobile: false, dpr: 1 }, 5000],,
+  ['wall-panel-1280x720', '/panel', { w: 1280, h: 720, mobile: false, dpr: 1 }, 5000],
   ['public-wall-1280x720', '/panel', { w: 1280, h: 720, mobile: false, dpr: 1 }, 6000],
   ['portal-home-1280x800', '/', DESK, 3500], ['portal-home-400x860', '/', PHONE, 3500],
   ['moon-stars-1280x800', '/coven', DESK, 3000], ['moon-stars-400x860', '/coven', PHONE, 3000],
@@ -55,6 +55,11 @@ const jobs = [
   ['spirit-meme-1280x800', '/coven', DESK, 2500, "document.querySelector('.coven-meme')?.scrollIntoView({block:'center'})"],
   ['horoscope-readings-1280x800', '/coven', DESK, 2500, tab('Horoscope') + ';setTimeout(()=>document.querySelector(\'.coven-reads\')?.scrollIntoView({block:\'center\'}),300)', 1800],
   ['little-one-moon-stars-1280x800', '/coven', DESK, 2500, "undefined"],
+  ['wall-quip-daddy-1280x720', '/panel', { w: 1280, h: 720, mobile: false, dpr: 1 }, 26500],
+  ['wall-quip-littleone-1280x720', '/panel', { w: 1280, h: 720, mobile: false, dpr: 1 }, 38500],
+  ['spirit-deity-1280x800', '/coven', DESK, 2500, "document.querySelector('.coven-spirit')?.scrollIntoView({block:'start'})"],
+  ['little-one-portal-home-1280x800', '/', DESK, 3500],
+  ['little-one-meme-1280x800', '/coven', DESK, 2500, "document.querySelector('.coven-meme')?.scrollIntoView({block:'center'})"],
   ['phasing-midframe-1280x800', '/coven', DESK, 2500, "[...document.querySelectorAll('.side nav a, .side nav button')].find(a=>/War Map/.test(a.textContent))?.click()", 230],
 ].filter((j) => !only || j[0].includes(only));
 const report = [];

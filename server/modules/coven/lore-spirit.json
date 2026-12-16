@@ -1,5 +1,5 @@
 {
- "_about": "Researched, local, no network. Every entry names its sources by id (see sources). 'link' says how solid the weekday tie is: day-name = the English weekday name is literally this god (or its Roman equivalent via interpretatio); classical = ancient writers equated the planet and this god; thematic = modern fit by domain, NOT an ancient equation. Correspondences vary by author and tradition; where they do, the entry says so.",
+ "_about": "Researched, local, no network. Every entry names its sources by id (see sources). 'link' says how solid the weekday tie is: day-name = the English weekday name is literally this god (or its Roman equivalent via interpretatio); classical = ancient writers equated the planet and this god; thematic = modern fit by domain, NOT an ancient equation. Correspondences vary by author and tradition; where they do, the entry says so. Deities rotate daily through 37 figures from 11 traditions; day correspondences come from correspondences.json.",
  "sources": {
   "cunningham_herbs": "Scott Cunningham, Cunningham's Encyclopedia of Magical Herbs (Llewellyn, 1985): the source for the herb-to-element attributions used here. Modern American Wiccan book, not ancient lore.",
   "cunningham_stones": "Scott Cunningham, Cunningham's Encyclopedia of Crystal, Gem & Metal Magic (Llewellyn, 1988). Stone correspondences are modern convention.",
@@ -33,7 +33,25 @@
   "leland": "Charles Leland, Aradia, or the Gospel of the Witches (1899): Italian folk magic as Leland reported it. Its authenticity is contested; Hutton, Triumph of the Moon, discusses it.",
   "golden_dawn": "Israel Regardie, The Golden Dawn (1937-40): the Hermetic Order of the Golden Dawn (founded 1888), source of the four quarters with elements and the pentagram rituals.",
   "cafe_astro": "Café Astrology, 'Days of the Week: Planet Rulers' (cafeastrology.com): planetary day rulers.",
-  "ostara_note": "Wheel of the Year: the eight-festival cycle in its present form dates from the 1950s-60s (Ross Nichols' Order of Bards, Ovates and Druids, then Gardner's Wicca); see Hutton, Stations of the Sun (1996)."
+  "ostara_note": "Wheel of the Year: the eight-festival cycle in its present form dates from the 1950s-60s (Ross Nichols' Order of Bards, Ovates and Druids, then Gardner's Wicca); see Hutton, Stations of the Sun (1996).",
+  "theoi_hekate": "Theoi Project, \"Hekate\" (ancient sources collected): https://www.theoi.com/Khthonios/Hekate.html",
+  "theoi_artemis": "Theoi Project, \"Artemis\": https://www.theoi.com/Olympios/Artemis.html",
+  "theoi_athena": "Theoi Project, \"Athena\": https://www.theoi.com/Olympios/Athena.html",
+  "ovid_fasti": "Ovid, Fasti, Book 1 (Janus) and Book 6 (Vesta), c. 8 CE.",
+  "cormac": "Sanas Cormaic (Cormac's Glossary), c. 900, entry \"Brigit\".",
+  "cath_maige_tuired": "Cath Maige Tuired (The Second Battle of Mag Tuired), trans. Elizabeth A. Gray, Irish Texts Society, 1982.",
+  "hanes_taliesin": "Hanes Taliesin, from Elis Gruffydd's 16th-century chronicle; trans. Patrick K. Ford, The Mabinogi and Other Medieval Welsh Tales, 1977.",
+  "mabinogion": "The Mabinogion, trans. Sioned Davies, Oxford World's Classics, 2007.",
+  "pillar_boatmen": "Pillar of the Boatmen, Musee de Cluny, Paris (inscription naming Cernunnos): https://en.wikipedia.org/wiki/Pillar_of_the_Boatmen",
+  "epona_src": "\"Epona\", with the December 18 feast in the Guidizzolo calendar: https://en.wikipedia.org/wiki/Epona",
+  "primary_chronicle": "The Russian Primary Chronicle, trans. S. H. Cross and O. P. Sherbowitz-Wetzor, 1953 (entries for 907, 971 and 980).",
+  "baltic_src": "Latvian dainas collected by Krisjanis Barons; overview at https://en.wikipedia.org/wiki/Saul%C4%97 and https://en.wikipedia.org/wiki/Laima",
+  "inana_descent": "Electronic Text Corpus of Sumerian Literature, \"Inana's descent to the nether world\": https://etcsl.orinst.ox.ac.uk/section1/tr141.htm",
+  "bede": "Bede, De temporum ratione (The Reckoning of Time), chapter 15, 725 CE.",
+  "corr_days_coven": "Desert Wind Coven, 'Days of the Week Correspondence' (Stephen Skinner tables): https://desertwindcoven.com/tables_days_of_the_week.html",
+  "corr_days_sage": "Magick & Sage, 'Magick and the Days of the Week' (Lady Nuri): https://magickandsage.com/blog/magick-and-the-days-of-the-week",
+  "corr_day_names": "Wikipedia, 'Names of the days of the week' (Old English day names and their gods): https://en.wikipedia.org/wiki/Names_of_the_days_of_the_week",
+  "corr_planets_agrippa": "Astronomicon, 'Planetary Correspondences: Table of the Seven' (compares Agrippa and the Picatrix): https://astronomicon.io/en/learn/correspondences/"
  },
  "elements": {
   "earth": {
@@ -643,5 +661,524 @@
     "cafe_astro"
    ]
   }
- ]
+ ],
+ "deities": [
+  {
+   "name": "Hekate",
+   "tradition": "Greek",
+   "domain": "crossroads, torches, thresholds and witchcraft",
+   "note": "Hesiod's Theogony praises her across earth, sea and sky; later Greek writers made her the goddess of crossroads and sorcery.",
+   "src": [
+    "hesiod",
+    "theoi_hekate"
+   ]
+  },
+  {
+   "name": "Artemis",
+   "tradition": "Greek",
+   "domain": "the hunt, wild country, and the protection of girls and women in childbirth",
+   "note": "Twin of Apollo. Later writers tied her to the Moon, as they tied Apollo to the Sun.",
+   "src": [
+    "homeric_hymns",
+    "theoi_artemis"
+   ]
+  },
+  {
+   "name": "Persephone",
+   "tradition": "Greek",
+   "domain": "the underworld and the return of spring",
+   "note": "The Homeric Hymn to Demeter tells of her taking by Hades and her yearly return, the root of the Eleusinian Mysteries.",
+   "src": [
+    "homeric_hymns",
+    "burkert"
+   ]
+  },
+  {
+   "name": "Demeter",
+   "tradition": "Greek",
+   "domain": "grain, harvest and the turning seasons",
+   "note": "Her grief for Persephone left the fields barren until her daughter came home.",
+   "src": [
+    "homeric_hymns",
+    "burkert"
+   ]
+  },
+  {
+   "name": "Athena",
+   "tradition": "Greek",
+   "domain": "wisdom, weaving, craft and strategy",
+   "note": "Patron of Athens; the Parthenon was built for her.",
+   "src": [
+    "theoi_athena",
+    "burkert"
+   ]
+  },
+  {
+   "name": "Hestia",
+   "tradition": "Greek",
+   "domain": "the hearth and the home fire",
+   "note": "She received the first and last offering at many Greek meals and sacrifices.",
+   "src": [
+    "homeric_hymns",
+    "burkert"
+   ]
+  },
+  {
+   "name": "Janus",
+   "tradition": "Roman",
+   "domain": "doorways, gates and beginnings",
+   "note": "Two faces, one looking back and one ahead. January carries his name.",
+   "src": [
+    "ovid_fasti",
+    "roman_religion"
+   ]
+  },
+  {
+   "name": "Vesta",
+   "tradition": "Roman",
+   "domain": "the sacred hearth of Rome",
+   "note": "Her flame was kept by the Vestal Virgins and was never meant to go out.",
+   "src": [
+    "ovid_fasti",
+    "roman_religion"
+   ]
+  },
+  {
+   "name": "Diana",
+   "tradition": "Roman",
+   "domain": "the hunt, the Moon and the crossroads",
+   "note": "Romans called her Trivia, 'of the three ways'. In Leland's 1899 Aradia she is queen of the witches, a folk claim, not ancient.",
+   "src": [
+    "roman_religion",
+    "leland"
+   ]
+  },
+  {
+   "name": "Freyja",
+   "tradition": "Norse",
+   "domain": "love, war, gold and seiðr",
+   "note": "Ynglinga saga says she first taught seiðr to the Æsir. She takes half the battle-slain to her hall Fólkvangr.",
+   "src": [
+    "ynglinga",
+    "gylfaginning"
+   ]
+  },
+  {
+   "name": "Frigg",
+   "tradition": "Norse",
+   "domain": "the household, marriage and foreknowledge",
+   "note": "Odin's wife. The Poetic Edda says she knows every fate, though she tells none.",
+   "src": [
+    "gylfaginning",
+    "poetic_edda"
+   ]
+  },
+  {
+   "name": "Skaði",
+   "tradition": "Norse",
+   "domain": "winter, mountains, skiing and the hunt",
+   "note": "A giantess who came armed to Asgard to avenge her father and left with a husband.",
+   "src": [
+    "gylfaginning",
+    "poetic_edda"
+   ]
+  },
+  {
+   "name": "Eir",
+   "tradition": "Norse",
+   "domain": "healing",
+   "note": "Snorri names her among the Ásynjur as the best of physicians.",
+   "src": [
+    "gylfaginning"
+   ]
+  },
+  {
+   "name": "Thor",
+   "tradition": "Norse",
+   "domain": "thunder, strength and the defense of gods and people",
+   "note": "Thursday is his day. His hammer Mjölnir guarded Asgard and blessed weddings.",
+   "src": [
+    "gylfaginning",
+    "poetic_edda"
+   ]
+  },
+  {
+   "name": "Brigid",
+   "tradition": "Irish",
+   "domain": "poetry, smithcraft and healing",
+   "note": "Cormac's Glossary names three Brigids, sisters of poetry, healing and the forge. Her feast, Imbolc, falls on February 1.",
+   "src": [
+    "cormac",
+    "irish_cycles"
+   ]
+  },
+  {
+   "name": "The Morrígan",
+   "tradition": "Irish",
+   "domain": "war, fate and sovereignty",
+   "note": "She foretells slaughter and victory in Cath Maige Tuired and meets Cú Chulainn in the Táin.",
+   "src": [
+    "cath_maige_tuired",
+    "irish_cycles"
+   ]
+  },
+  {
+   "name": "Lugh",
+   "tradition": "Irish",
+   "domain": "every skill and art, and kingship",
+   "note": "He won entry to Tara by mastering every craft at once. Lughnasadh, August 1, carries his name.",
+   "src": [
+    "cath_maige_tuired",
+    "irish_cycles"
+   ]
+  },
+  {
+   "name": "Manannán mac Lir",
+   "tradition": "Irish",
+   "domain": "the sea, mists and the Otherworld",
+   "note": "A sea god who drives his chariot over the waves as if they were a plain of flowers.",
+   "src": [
+    "irish_cycles"
+   ]
+  },
+  {
+   "name": "The Dagda",
+   "tradition": "Irish",
+   "domain": "abundance, the seasons and the good of the tribe",
+   "note": "He owns a cauldron that never runs empty and a club that kills and revives.",
+   "src": [
+    "cath_maige_tuired",
+    "irish_cycles"
+   ]
+  },
+  {
+   "name": "Cerridwen",
+   "tradition": "Welsh",
+   "domain": "the cauldron of inspiration",
+   "note": "In the tale of Taliesin she brews a year and a day for wisdom; three drops land on the boy Gwion instead.",
+   "src": [
+    "hanes_taliesin"
+   ]
+  },
+  {
+   "name": "Rhiannon",
+   "tradition": "Welsh",
+   "domain": "horses, birds and sovereignty",
+   "note": "In the First Branch of the Mabinogi she rides past every pursuer at an easy walk. Her birds wake the dead and lull the living.",
+   "src": [
+    "mabinogion"
+   ]
+  },
+  {
+   "name": "Arianrhod",
+   "tradition": "Welsh",
+   "domain": "the silver wheel, fate and the stars",
+   "note": "A powerful figure of the Fourth Branch of the Mabinogi; her name means silver wheel.",
+   "src": [
+    "mabinogion"
+   ]
+  },
+  {
+   "name": "Cernunnos",
+   "tradition": "Gaulish",
+   "domain": "the antlered god of wild things",
+   "note": "The name survives once, on the Pillar of the Boatmen in Paris, carved early in the first century CE. Much said about him today is modern reconstruction.",
+   "src": [
+    "pillar_boatmen"
+   ]
+  },
+  {
+   "name": "Epona",
+   "tradition": "Gaulish",
+   "domain": "horses, riders and safe journeys",
+   "note": "Honored across the Roman Empire, above all by cavalrymen. One Roman calendar gives her a feast on December 18.",
+   "src": [
+    "epona_src"
+   ]
+  },
+  {
+   "name": "Isis",
+   "tradition": "Egyptian",
+   "domain": "magic, kingship and devotion",
+   "note": "She gathered the scattered Osiris and raised Horus. Plutarch wrote her story down for Greek readers.",
+   "src": [
+    "plutarch_isis",
+    "wilkinson"
+   ]
+  },
+  {
+   "name": "Bastet",
+   "tradition": "Egyptian",
+   "domain": "home, cats and protection",
+   "note": "Herodotus describes her festival at Bubastis as the largest in Egypt.",
+   "src": [
+    "herodotus",
+    "wilkinson"
+   ]
+  },
+  {
+   "name": "Ma'at",
+   "tradition": "Egyptian",
+   "domain": "truth, balance and cosmic order",
+   "note": "The dead heart was weighed against her feather.",
+   "src": [
+    "wilkinson"
+   ]
+  },
+  {
+   "name": "Thoth",
+   "tradition": "Egyptian",
+   "domain": "writing, reckoning and the Moon",
+   "note": "Scribe of the gods. The Greeks matched him with Hermes.",
+   "src": [
+    "wilkinson",
+    "plutarch_isis"
+   ]
+  },
+  {
+   "name": "Hathor",
+   "tradition": "Egyptian",
+   "domain": "love, music, dance and joy",
+   "note": "Lady of the sycamore. Greeks matched her with Aphrodite.",
+   "src": [
+    "wilkinson"
+   ]
+  },
+  {
+   "name": "Anubis",
+   "tradition": "Egyptian",
+   "domain": "embalming, cemeteries and guiding the dead",
+   "note": "The jackal god who guarded tombs and oversaw the weighing of the heart.",
+   "src": [
+    "wilkinson"
+   ]
+  },
+  {
+   "name": "Mokosh",
+   "tradition": "Slavic",
+   "domain": "spinning, women's work and the moist earth",
+   "note": "The Primary Chronicle lists her among the idols Prince Vladimir set up in Kyiv in 980.",
+   "src": [
+    "primary_chronicle",
+    "slavic"
+   ]
+  },
+  {
+   "name": "Perun",
+   "tradition": "Slavic",
+   "domain": "thunder, oaks and oaths",
+   "note": "The Rus' swore treaties by Perun, as the Primary Chronicle records.",
+   "src": [
+    "primary_chronicle",
+    "slavic"
+   ]
+  },
+  {
+   "name": "Veles",
+   "tradition": "Slavic",
+   "domain": "cattle, wealth and the underworld",
+   "note": "Sworn by beside Perun in the Rus' treaties under the name Volos.",
+   "src": [
+    "primary_chronicle",
+    "slavic"
+   ]
+  },
+  {
+   "name": "Saulė",
+   "tradition": "Baltic",
+   "domain": "the Sun, life and fertility",
+   "note": "The Sun goddess of Lithuanian and Latvian folk songs, who drives her chariot across the sky.",
+   "src": [
+    "baltic_src"
+   ]
+  },
+  {
+   "name": "Laima",
+   "tradition": "Baltic",
+   "domain": "fate, birth and luck",
+   "note": "In Latvian and Lithuanian folk songs she sets each life's fate at birth.",
+   "src": [
+    "baltic_src"
+   ]
+  },
+  {
+   "name": "Inanna",
+   "tradition": "Sumerian",
+   "domain": "love, war and the planet Venus",
+   "note": "Her descent to the underworld is one of the oldest written myths.",
+   "src": [
+    "inana_descent"
+   ]
+  },
+  {
+   "name": "Eostre",
+   "tradition": "Anglo-Saxon",
+   "domain": "the spring month and, perhaps, the dawn",
+   "note": "Known only from one line in Bede, who says the month Eosturmonath was named for her.",
+   "src": [
+    "bede"
+   ]
+  }
+ ],
+ "dayCorrespondence": {
+  "1": {
+   "colors": [
+    "silver",
+    "white",
+    "blue"
+   ],
+   "crystals": [
+    "moonstone",
+    "selenite",
+    "pearl"
+   ],
+   "herbs": [
+    "rosemary",
+    "hyssop"
+   ],
+   "intent": "dreams, intuition, rest, the tides of feeling",
+   "src": [
+    "corr_day_names",
+    "corr_days_coven",
+    "corr_days_sage",
+    "corr_planets_agrippa"
+   ]
+  },
+  "2": {
+   "colors": [
+    "red",
+    "black",
+    "orange"
+   ],
+   "crystals": [
+    "carnelian",
+    "bloodstone",
+    "red jasper"
+   ],
+   "herbs": [
+    "nettle",
+    "garlic"
+   ],
+   "intent": "courage, strength, defense, protection",
+   "src": [
+    "corr_day_names",
+    "corr_days_coven",
+    "corr_days_sage",
+    "corr_planets_agrippa"
+   ]
+  },
+  "3": {
+   "colors": [
+    "purple",
+    "orange"
+   ],
+   "crystals": [
+    "agate",
+    "fluorite",
+    "citrine"
+   ],
+   "herbs": [
+    "marjoram",
+    "parsley"
+   ],
+   "intent": "words, study, messages, clever plans",
+   "src": [
+    "corr_day_names",
+    "corr_days_coven",
+    "corr_days_sage",
+    "corr_planets_agrippa"
+   ]
+  },
+  "4": {
+   "colors": [
+    "blue",
+    "purple",
+    "green"
+   ],
+   "crystals": [
+    "amethyst",
+    "turquoise",
+    "emerald"
+   ],
+   "herbs": [
+    "mint",
+    "basil"
+   ],
+   "intent": "luck, growth, abundance, justice",
+   "src": [
+    "corr_day_names",
+    "corr_days_coven",
+    "corr_days_sage",
+    "corr_planets_agrippa"
+   ]
+  },
+  "5": {
+   "colors": [
+    "pink",
+    "green",
+    "rose"
+   ],
+   "crystals": [
+    "rose quartz",
+    "emerald",
+    "lapis lazuli"
+   ],
+   "herbs": [
+    "rose",
+    "myrtle"
+   ],
+   "intent": "love, beauty, friendship, pleasure",
+   "src": [
+    "corr_day_names",
+    "corr_days_coven",
+    "corr_days_sage",
+    "corr_planets_agrippa"
+   ]
+  },
+  "6": {
+   "colors": [
+    "black",
+    "deep purple"
+   ],
+   "crystals": [
+    "obsidian",
+    "onyx",
+    "smoky quartz"
+   ],
+   "herbs": [
+    "rue",
+    "cypress"
+   ],
+   "intent": "protection, banishing, boundaries, discipline",
+   "src": [
+    "corr_day_names",
+    "corr_days_coven",
+    "corr_days_sage",
+    "corr_planets_agrippa"
+   ]
+  },
+  "0": {
+   "colors": [
+    "gold",
+    "yellow",
+    "orange"
+   ],
+   "crystals": [
+    "sunstone",
+    "citrine",
+    "ruby"
+   ],
+   "herbs": [
+    "marigold",
+    "saffron"
+   ],
+   "intent": "vitality, success, clarity",
+   "src": [
+    "corr_day_names",
+    "corr_days_coven",
+    "corr_days_sage",
+    "corr_planets_agrippa"
+   ]
+  }
+ }
 }

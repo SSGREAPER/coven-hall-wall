@@ -90,7 +90,7 @@ export async function storeMedia(
   file: File,
   uploadedBy: string | null,
 ): Promise<MediaRow> {
-  if (file.size > MAX_BYTES) throw badRequest('that file is too big — 20 MB is the limit');
+  if (file.size > MAX_BYTES) throw badRequest('that file is too big. 20 MB is the limit');
 
   const bytes = new Uint8Array(await file.arrayBuffer());
   if (bytes.byteLength === 0) throw badRequest('that file is empty');

@@ -42,7 +42,7 @@ function unknown(label: string, feed: CalendarFeed | null, zone?: string): Calen
     label,
     until: null,
     until_label: null,
-    text: `Not sure about ${label} — ${tail}`,
+    text: `Not sure about ${label} · ${tail}`,
   };
 }
 

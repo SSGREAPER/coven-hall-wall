@@ -549,7 +549,7 @@ export function renderCard(note: NoteRow, template: string): RenderedCard {
     const extras = extrasForRender(note, passage);
     if (!extras?.illum || !hasFrontImage(note.media)) return missingExtra(note);
     return {
-      prompt: 'Look at the picture — recite the verse.',
+      prompt: 'Look at the picture. Recite the verse.',
       answer: note.text,
       caption: note.reference ?? '',
       hidden: [],

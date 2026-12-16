@@ -258,7 +258,7 @@ export function workLabel(db: DB): string {
   const config = feedConfig('work');
   if (config.labelOverride) return config.labelOverride;
   const person = boundPerson(db, config);
-  return person?.name ?? 'Work';
+  return person?.name ?? 'Daddy'; // Coven Hall: the work feed is Daddy's frame profile
 }
 
 export function boundPerson(

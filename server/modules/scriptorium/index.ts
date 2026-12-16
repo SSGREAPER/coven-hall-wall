@@ -949,7 +949,7 @@ function saveDraftPayload(
     )
     .run(encoded, updatedAt, row.id, row.payload).changes;
   if (changed !== 1) {
-    throw conflict('this draft changed while you were working — reload it');
+    throw conflict('this draft changed while you were working. Reload it');
   }
   return { ...row, payload: encoded, updated_at: updatedAt };
 }
