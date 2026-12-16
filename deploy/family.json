@@ -1,0 +1,92 @@
+{
+  "houseName": "The Coven Hall",
+  "dailyTitle": "The Nightly Omen",
+  "coinName": "Blood Coin",
+  "members": [
+    {
+      "name": "Daddy",
+      "username": "daddy",
+      "role": "admin",
+      "glyph": "⚔️",
+      "blurb": "Warlord · Veteran",
+      "sort": 1,
+      "deck": true,
+      "pronoun": "him",
+      "earnsKoin": true
+    },
+    {
+      "name": "Little One",
+      "username": "littleone",
+      "role": "admin",
+      "glyph": "🌙",
+      "blurb": "Witch",
+      "sort": 2,
+      "deck": true,
+      "pronoun": "her",
+      "earnsKoin": true
+    }
+  ],
+  "zones": [
+    [
+      "Kitchen",
+      [
+        "Little One"
+      ]
+    ],
+    [
+      "Living Room",
+      [
+        "Daddy"
+      ]
+    ],
+    [
+      "Dining Room",
+      [
+        "Little One"
+      ]
+    ],
+    [
+      "Entry & Porch",
+      [
+        "Daddy"
+      ]
+    ],
+    [
+      "Study",
+      [
+        "Daddy"
+      ]
+    ]
+  ],
+  "habits": [
+    [
+      "Make the bed",
+      1,
+      2
+    ],
+    [
+      "Brush your teeth",
+      2,
+      2
+    ],
+    [
+      "Read 20 minutes",
+      1,
+      5
+    ]
+  ],
+  "shop": [
+    [
+      "Movie night pick",
+      15
+    ],
+    [
+      "Sleep in",
+      20
+    ],
+    [
+      "Dinner out",
+      35
+    ]
+  ]
+}
