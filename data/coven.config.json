@@ -1,0 +1,23 @@
+{
+  "_comment": "Coven Hall config. Place feeds the Moon & Stars and Star Chart. Signs feed the Horoscope (Daddy: Aquarius, Little One: Leo). Display names are Daddy and Little One; ids are daddy and littleone. Env override: BURROW_COVEN_CONFIG=/path/to.json",
+  "place": {
+    "name": "Post Falls, ID",
+    "lat": 47.718,
+    "lon": -116.951,
+    "elevation": 650
+  },
+  "people": [
+    {
+      "id": "daddy",
+      "name": "Daddy",
+      "role": "warlord",
+      "sun": "Aquarius"
+    },
+    {
+      "id": "littleone",
+      "name": "Little One",
+      "role": "witch",
+      "sun": "Leo"
+    }
+  ]
+}
