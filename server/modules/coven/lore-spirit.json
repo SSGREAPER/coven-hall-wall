@@ -1,0 +1,647 @@
+{
+ "_about": "Researched, local, no network. Every entry names its sources by id (see sources). 'link' says how solid the weekday tie is: day-name = the English weekday name is literally this god (or its Roman equivalent via interpretatio); classical = ancient writers equated the planet and this god; thematic = modern fit by domain, NOT an ancient equation. Correspondences vary by author and tradition; where they do, the entry says so.",
+ "sources": {
+  "cunningham_herbs": "Scott Cunningham, Cunningham's Encyclopedia of Magical Herbs (Llewellyn, 1985): the source for the herb-to-element attributions used here. Modern American Wiccan book, not ancient lore.",
+  "cunningham_stones": "Scott Cunningham, Cunningham's Encyclopedia of Crystal, Gem & Metal Magic (Llewellyn, 1988). Stone correspondences are modern convention.",
+  "hutton_moon": "Ronald Hutton, The Triumph of the Moon: A History of Modern Pagan Witchcraft (Oxford, 1999): origins of Wicca, the circle and the quarters in ceremonial magic.",
+  "hutton_islands": "Ronald Hutton, The Pagan Religions of the Ancient British Isles (Blackwell, 1991).",
+  "hutton_blood": "Ronald Hutton, Blood and Mistletoe: The History of the Druids in Britain (Yale, 2009): modern Druidry versus the ancient druids.",
+  "agrippa": "Heinrich Cornelius Agrippa, Three Books of Occult Philosophy (1531-33): the classical planet/element/day scheme as the Renaissance magicians had it.",
+  "empedocles": "Empedocles (5th c. BCE): the four 'roots' fire, air, water, earth; Aristotle added aether as the fifth element (De Caelo).",
+  "gardner": "Gerald Gardner, Witchcraft Today (1954) and The Meaning of Witchcraft (1959): the founding books of Wicca.",
+  "valiente": "Doreen Valiente, An ABC of Witchcraft Past and Present (1973).",
+  "davies_cunning": "Owen Davies, Popular Magic: Cunning-folk in English History (Hambledon, 2003): the hedge and village practitioners of England.",
+  "price_viking": "Neil Price, The Viking Way: Magic and Mind in Late Iron Age Scandinavia (Oxbow, 2nd ed. 2019): seiðr and the völur.",
+  "ynglinga": "Snorri Sturluson, Heimskringla, Ynglinga saga (c. 1230), ch. 4 and 7: Freyja taught seiðr to the Æsir; Odin practised it.",
+  "gylfaginning": "Snorri Sturluson, Prose Edda, Gylfaginning (c. 1220): Sól, Máni, Týr and Fenrir, Hel, Thor, Freyja, Frigg.",
+  "poetic_edda": "The Poetic Edda (Codex Regius, c. 1270): Hávamál (Odin and the runes), Völuspá (a völva speaks), Þrymskviða (Thor).",
+  "hesiod": "Hesiod, Theogony (c. 700 BCE): Hekate honoured above all by Zeus; Cronus, Helios, Selene.",
+  "homeric_hymns": "The Homeric Hymns (7th-6th c. BCE): to Hermes (4), Aphrodite (5), Demeter (2), Apollo (3), Helios (31), Selene (32).",
+  "orphic": "The Orphic Hymns (Hellenistic/Roman era): to Hekate, Selene, Hermes and others.",
+  "burkert": "Walter Burkert, Greek Religion (Harvard, 1985).",
+  "wilkinson": "Richard H. Wilkinson, The Complete Gods and Goddesses of Ancient Egypt (Thames & Hudson, 2003).",
+  "herodotus": "Herodotus, Histories, Book 2 (5th c. BCE): the Greek equations of Egyptian gods with Greek ones.",
+  "plutarch_isis": "Plutarch, On Isis and Osiris (c. 100 CE).",
+  "tacitus": "Tacitus, Germania ch. 9 (98 CE): the Germans chiefly worship 'Mercury' (read as Woden), then Hercules and Mars.",
+  "irish_cycles": "The Irish mythological and Ulster cycles (medieval manuscripts: Lebor Gabála Érenn, Cath Maige Tuired, Táin Bó Cúailnge): the Dagda, the Morrígan, Brigid, Lugh, Ogma.",
+  "ogham": "Auraicept na n-Éces and the Book of Ballymote (14th c.): the medieval Irish tradition that Ogma devised ogham.",
+  "roman_religion": "Jörg Rüpke, ed., A Companion to Roman Religion (Blackwell, 2007); Macrobius, Saturnalia (c. 430 CE).",
+  "cat_dayname": "Old English day names (Sunnandæg, Mōnandæg, Tīwesdæg, Wōdnesdæg, Þunresdæg, Frīgedæg, Sæternesdæg): the Germanic gods standing in for Roman planetary gods (interpretatio germanica).",
+  "moura": "Ann Moura, Green Witchcraft: Folk Traditions, Fairies, and Natural Magic (Llewellyn, 1996).",
+  "johnson_kitchen": "Cait Johnson, Witch in the Kitchen: Magical Cooking for All Seasons (Destiny, 2001); Cunningham, Wicca: A Guide for the Solitary Practitioner (1988).",
+  "slavic": "Slavic folk tales collected by Alexander Afanasyev (Russian Fairy Tales, 1855-63): Baba Yaga. The old Slavic religion itself is poorly documented; much of what is repeated online is modern reconstruction.",
+  "leland": "Charles Leland, Aradia, or the Gospel of the Witches (1899): Italian folk magic as Leland reported it. Its authenticity is contested; Hutton, Triumph of the Moon, discusses it.",
+  "golden_dawn": "Israel Regardie, The Golden Dawn (1937-40): the Hermetic Order of the Golden Dawn (founded 1888), source of the four quarters with elements and the pentagram rituals.",
+  "cafe_astro": "Café Astrology, 'Days of the Week: Planet Rulers' (cafeastrology.com): planetary day rulers.",
+  "ostara_note": "Wheel of the Year: the eight-festival cycle in its present form dates from the 1950s-60s (Ross Nichols' Order of Bards, Ovates and Druids, then Gardner's Wicca); see Hutton, Stations of the Sun (1996)."
+ },
+ "elements": {
+  "earth": {
+   "name": "Earth",
+   "sigil": "earth",
+   "direction": "North",
+   "colors": [
+    "green",
+    "brown",
+    "black"
+   ],
+   "tool": "pentacle",
+   "signs": [
+    "Taurus",
+    "Virgo",
+    "Capricorn"
+   ],
+   "quality": "body, steadiness, work, money, home",
+   "herbs": [
+    "patchouli",
+    "vervain",
+    "mugwort",
+    "barley",
+    "cypress"
+   ],
+   "stones": [
+    "moss agate",
+    "green aventurine",
+    "black tourmaline"
+   ],
+   "practice": "Ground, plant, build, tidy the altar, count what you have.",
+   "note": "Season is winter in most Wiccan lore (autumn in some). Directions are northern-hemisphere convention.",
+   "src": [
+    "hutton_moon",
+    "golden_dawn",
+    "cunningham_herbs",
+    "cunningham_stones",
+    "empedocles"
+   ]
+  },
+  "air": {
+   "name": "Air",
+   "sigil": "air",
+   "direction": "East",
+   "colors": [
+    "yellow",
+    "white",
+    "pale blue"
+   ],
+   "tool": "wand or athame (traditions differ)",
+   "signs": [
+    "Gemini",
+    "Libra",
+    "Aquarius"
+   ],
+   "quality": "mind, speech, study, travel, new starts",
+   "herbs": [
+    "lavender",
+    "sage",
+    "mint",
+    "fennel",
+    "marjoram"
+   ],
+   "stones": [
+    "clear quartz",
+    "fluorite",
+    "citrine"
+   ],
+   "practice": "Read, write, plan, call someone, open the windows, burn incense.",
+   "note": "Gardnerian Wicca gives the athame to Air; many covens give it to Fire. Season: spring, dawn.",
+   "src": [
+    "hutton_moon",
+    "golden_dawn",
+    "cunningham_herbs",
+    "cunningham_stones",
+    "empedocles"
+   ]
+  },
+  "fire": {
+   "name": "Fire",
+   "sigil": "fire",
+   "direction": "South",
+   "colors": [
+    "red",
+    "orange",
+    "gold"
+   ],
+   "tool": "wand or athame (traditions differ)",
+   "signs": [
+    "Aries",
+    "Leo",
+    "Sagittarius"
+   ],
+   "quality": "will, courage, drive, passion, transformation",
+   "herbs": [
+    "basil",
+    "rosemary",
+    "cinnamon",
+    "frankincense",
+    "ginger"
+   ],
+   "stones": [
+    "carnelian",
+    "garnet",
+    "red jasper"
+   ],
+   "practice": "Light the candle, do the hard thing, train, cook over flame, finish what you started.",
+   "note": "Season: summer, noon. Some southern-hemisphere practitioners reverse north and south.",
+   "src": [
+    "hutton_moon",
+    "golden_dawn",
+    "cunningham_herbs",
+    "cunningham_stones",
+    "empedocles"
+   ]
+  },
+  "water": {
+   "name": "Water",
+   "sigil": "water",
+   "direction": "West",
+   "colors": [
+    "blue",
+    "silver",
+    "sea green"
+   ],
+   "tool": "chalice",
+   "signs": [
+    "Cancer",
+    "Scorpio",
+    "Pisces"
+   ],
+   "quality": "feeling, dreams, healing, intuition, cleansing",
+   "herbs": [
+    "chamomile",
+    "rose",
+    "thyme",
+    "yarrow",
+    "myrrh"
+   ],
+   "stones": [
+    "moonstone",
+    "aquamarine",
+    "blue lace agate"
+   ],
+   "practice": "Bathe, cry if you need to, scry, journal dreams, make tea, forgive.",
+   "note": "Season: autumn, dusk. In Wicca the quarter Water sits in the West.",
+   "src": [
+    "hutton_moon",
+    "golden_dawn",
+    "cunningham_herbs",
+    "cunningham_stones",
+    "empedocles"
+   ]
+  },
+  "spirit": {
+   "name": "Spirit",
+   "sigil": "spirit",
+   "direction": "Centre, above and within",
+   "colors": [
+    "white",
+    "violet",
+    "black"
+   ],
+   "tool": "the circle itself",
+   "signs": [],
+   "quality": "the whole, the unseen, what connects the four",
+   "herbs": [],
+   "stones": [
+    "clear quartz",
+    "selenite"
+   ],
+   "practice": "Sit still, pray, meditate, thank the ancestors, do nothing hurried.",
+   "note": "Aether is Aristotle's fifth element; Wicca marks it as the top point of the pentagram. 'Akasha' is the Sanskrit word borrowed by 19th-century occultists. Not every tradition uses a fifth element.",
+   "src": [
+    "empedocles",
+    "golden_dawn",
+    "hutton_moon"
+   ]
+  }
+ },
+ "weekdays": {
+  "0": {
+   "planet": "Sun",
+   "spirits": [
+    {
+     "name": "Helios",
+     "tradition": "Greek",
+     "domain": "the Sun, who sees all",
+     "link": "classical",
+     "src": [
+      "homeric_hymns",
+      "hesiod"
+     ]
+    },
+    {
+     "name": "Sól",
+     "tradition": "Norse",
+     "domain": "the Sun, driver of the sun-chariot",
+     "link": "day-name",
+     "src": [
+      "gylfaginning",
+      "cat_dayname"
+     ]
+    },
+    {
+     "name": "Apollo",
+     "tradition": "Greek",
+     "domain": "light, prophecy, music, healing",
+     "link": "classical",
+     "src": [
+      "homeric_hymns",
+      "burkert"
+     ]
+    },
+    {
+     "name": "Ra",
+     "tradition": "Egyptian",
+     "domain": "the Sun god, creator, who sails the sky by day",
+     "link": "thematic",
+     "src": [
+      "wilkinson"
+     ]
+    }
+   ]
+  },
+  "1": {
+   "planet": "Moon",
+   "spirits": [
+    {
+     "name": "Selene",
+     "tradition": "Greek",
+     "domain": "the Moon driving her chariot across the night",
+     "link": "classical",
+     "src": [
+      "homeric_hymns",
+      "orphic"
+     ]
+    },
+    {
+     "name": "Máni",
+     "tradition": "Norse",
+     "domain": "the Moon, brother of Sól",
+     "link": "day-name",
+     "src": [
+      "gylfaginning",
+      "cat_dayname"
+     ]
+    },
+    {
+     "name": "Hekate",
+     "tradition": "Greek",
+     "domain": "crossroads, keys, torches, thresholds and witchcraft",
+     "link": "thematic",
+     "src": [
+      "hesiod",
+      "orphic",
+      "burkert"
+     ]
+    },
+    {
+     "name": "Khonsu",
+     "tradition": "Egyptian",
+     "domain": "the Moon god, 'the traveller', healer",
+     "link": "thematic",
+     "src": [
+      "wilkinson"
+     ]
+    }
+   ]
+  },
+  "2": {
+   "planet": "Mars",
+   "spirits": [
+    {
+     "name": "Týr",
+     "tradition": "Norse",
+     "domain": "law, oaths and courage (he gave his hand to bind Fenrir)",
+     "link": "day-name",
+     "src": [
+      "gylfaginning",
+      "cat_dayname"
+     ]
+    },
+    {
+     "name": "Ares",
+     "tradition": "Greek",
+     "domain": "war and battle-fury",
+     "link": "classical",
+     "src": [
+      "burkert"
+     ]
+    },
+    {
+     "name": "The Morrígan",
+     "tradition": "Irish",
+     "domain": "war, fate and sovereignty",
+     "link": "thematic",
+     "src": [
+      "irish_cycles"
+     ]
+    },
+    {
+     "name": "Sekhmet",
+     "tradition": "Egyptian",
+     "domain": "the lioness: war, plague and healing",
+     "link": "thematic",
+     "src": [
+      "wilkinson"
+     ]
+    }
+   ]
+  },
+  "3": {
+   "planet": "Mercury",
+   "spirits": [
+    {
+     "name": "Hermes",
+     "tradition": "Greek",
+     "domain": "messages, roads, boundaries, trade, wit",
+     "link": "classical",
+     "src": [
+      "homeric_hymns",
+      "burkert"
+     ]
+    },
+    {
+     "name": "Odin (Woden)",
+     "tradition": "Norse",
+     "domain": "wisdom, runes, poetry and seiðr",
+     "link": "day-name",
+     "src": [
+      "poetic_edda",
+      "ynglinga",
+      "tacitus",
+      "cat_dayname"
+     ]
+    },
+    {
+     "name": "Thoth",
+     "tradition": "Egyptian",
+     "domain": "writing, counting, the Moon and wise speech",
+     "link": "classical",
+     "src": [
+      "wilkinson",
+      "herodotus"
+     ]
+    },
+    {
+     "name": "Ogma",
+     "tradition": "Irish",
+     "domain": "eloquence; credited in tradition with devising ogham",
+     "link": "thematic",
+     "src": [
+      "irish_cycles",
+      "ogham"
+     ]
+    }
+   ]
+  },
+  "4": {
+   "planet": "Jupiter",
+   "spirits": [
+    {
+     "name": "Thor",
+     "tradition": "Norse",
+     "domain": "thunder, protection of Midgard, oaths",
+     "link": "day-name",
+     "src": [
+      "gylfaginning",
+      "poetic_edda",
+      "cat_dayname"
+     ]
+    },
+    {
+     "name": "Zeus",
+     "tradition": "Greek",
+     "domain": "sky and thunder, justice, hospitality",
+     "link": "classical",
+     "src": [
+      "hesiod",
+      "burkert"
+     ]
+    },
+    {
+     "name": "The Dagda",
+     "tradition": "Irish",
+     "domain": "the 'good god': plenty (his cauldron), strength, kingship",
+     "link": "thematic",
+     "src": [
+      "irish_cycles"
+     ]
+    }
+   ]
+  },
+  "5": {
+   "planet": "Venus",
+   "spirits": [
+    {
+     "name": "Aphrodite",
+     "tradition": "Greek",
+     "domain": "love, desire and beauty",
+     "link": "classical",
+     "src": [
+      "homeric_hymns",
+      "hesiod"
+     ]
+    },
+    {
+     "name": "Freyja",
+     "tradition": "Norse",
+     "domain": "love, wealth, war-dead, and seiðr (she taught it to the Æsir). Friday is Frige's day: Frigg or Freyja, the sources blur",
+     "link": "day-name",
+     "src": [
+      "ynglinga",
+      "gylfaginning",
+      "cat_dayname"
+     ]
+    },
+    {
+     "name": "Hathor",
+     "tradition": "Egyptian",
+     "domain": "joy, music, love and motherhood; the Greeks equated her with Aphrodite",
+     "link": "classical",
+     "src": [
+      "wilkinson",
+      "herodotus"
+     ]
+    }
+   ]
+  },
+  "6": {
+   "planet": "Saturn",
+   "spirits": [
+    {
+     "name": "Saturn",
+     "tradition": "Roman",
+     "domain": "sowing, time and the golden age; Saturnalia is his midwinter feast",
+     "link": "day-name",
+     "src": [
+      "roman_religion",
+      "cat_dayname"
+     ]
+    },
+    {
+     "name": "Cronus",
+     "tradition": "Greek",
+     "domain": "the Titan king before Zeus",
+     "link": "classical",
+     "src": [
+      "hesiod"
+     ]
+    },
+    {
+     "name": "Anubis",
+     "tradition": "Egyptian",
+     "domain": "embalming, the guide of the dead at the crossing",
+     "link": "thematic",
+     "src": [
+      "wilkinson"
+     ]
+    },
+    {
+     "name": "Hel",
+     "tradition": "Norse",
+     "domain": "ruler of the realm of the dead that bears her name",
+     "link": "thematic",
+     "src": [
+      "gylfaginning"
+     ]
+    }
+   ]
+  }
+ },
+ "traditions": [
+  {
+   "id": "wicca",
+   "name": "Wicca",
+   "where": "England, 1950s onward",
+   "line": "A modern initiatory witchcraft religion: a Goddess and Horned God, the Wheel of the Year, esbats at full moons, a circle cast in the four quarters.",
+   "caveat": "It was published by Gerald Gardner in 1954; the claim of an unbroken ancient witch-cult is not supported by the historical evidence.",
+   "src": [
+    "gardner",
+    "valiente",
+    "hutton_moon"
+   ]
+  },
+  {
+   "id": "seidr",
+   "name": "Norse seiðr and heathenry",
+   "where": "Scandinavia, Viking Age and before",
+   "line": "Seiðr is the Norse craft of fate and seeing, practised by the völva with a staff. Odin and Freyja are both credited with it.",
+   "caveat": "Sources are late (13th c.) and written by Christians; modern practice is reconstruction.",
+   "src": [
+    "price_viking",
+    "ynglinga",
+    "poetic_edda"
+   ]
+  },
+  {
+   "id": "celtic",
+   "name": "Celtic and Druid traditions",
+   "where": "Ireland, Wales, Britain",
+   "line": "Gods such as Brigid, the Dagda and Cerridwen's cauldron live in medieval Irish and Welsh stories; modern Druidry is a revival.",
+   "caveat": "Ancient druids left no writings; modern Druidry dates from the 1700s-1900s (see Hutton).",
+   "src": [
+    "irish_cycles",
+    "hutton_islands",
+    "hutton_blood"
+   ]
+  },
+  {
+   "id": "hellenic",
+   "name": "Hellenic polytheism",
+   "where": "Ancient Greece, revived today",
+   "line": "Hymns, offerings and festivals for the Olympians, Hekate at the crossroads, Hestia at the hearth.",
+   "caveat": "The best sources are poems and inscriptions; household practice is thinly recorded.",
+   "src": [
+    "hesiod",
+    "homeric_hymns",
+    "orphic",
+    "burkert"
+   ]
+  },
+  {
+   "id": "kemetic",
+   "name": "Kemetic (Egyptian)",
+   "where": "Egypt, three thousand years",
+   "line": "Heka, the force of effective speech and act, was a god; temple ritual, amulets and spells were part of ordinary medicine and protection.",
+   "caveat": "The 'Kemetic Orthodoxy' and similar groups are modern revivals.",
+   "src": [
+    "wilkinson",
+    "plutarch_isis"
+   ]
+  },
+  {
+   "id": "roman",
+   "name": "Roman religion",
+   "where": "Rome",
+   "line": "Household gods (lares, penates), Vesta's fire, state festivals such as Saturnalia, and oaths kept to the letter.",
+   "caveat": "Much of it was civic ritual rather than belief in the modern sense.",
+   "src": [
+    "roman_religion"
+   ]
+  },
+  {
+   "id": "folk",
+   "name": "Folk and hedge witchcraft",
+   "where": "England and Europe, 1500s-1900s",
+   "line": "Cunning-folk healed, found lost things and broke curses with herbs, charms and prayers; 'hedge-riding' is a modern name for crossing into the wild by trance.",
+   "caveat": "Historical cunning-folk were mostly Christian and are not the same as modern Wicca.",
+   "src": [
+    "davies_cunning",
+    "hutton_moon"
+   ]
+  },
+  {
+   "id": "kitchen",
+   "name": "Kitchen witchcraft",
+   "where": "Modern home practice",
+   "line": "Magic at the stove: intention in the stirring, herbs in the pot, the hearth as the altar, bread and tea as offerings.",
+   "caveat": "A modern name for a very old habit of putting care into food.",
+   "src": [
+    "johnson_kitchen"
+   ]
+  },
+  {
+   "id": "green",
+   "name": "Green witchcraft",
+   "where": "Modern, rooted in herbalism",
+   "line": "Working with plants, seasons and land: growing, drying, tincturing and noticing what the garden is doing.",
+   "caveat": "Modern magical attributions are not medical advice; check a plant before you ingest it.",
+   "src": [
+    "moura",
+    "cunningham_herbs"
+   ]
+  },
+  {
+   "id": "slavic",
+   "name": "Slavic folk magic",
+   "where": "Eastern Europe",
+   "line": "House spirits (domovoi), charms and the old witch of the tales, Baba Yaga, who lives in a hut on hen's legs.",
+   "caveat": "Baba Yaga is folklore, not a documented deity; reconstructed Slavic religion is partly modern.",
+   "src": [
+    "slavic"
+   ]
+  },
+  {
+   "id": "italian",
+   "name": "Italian folk magic (stregheria)",
+   "where": "Italy",
+   "line": "Strega herb-and-charm folk practice; the 'Gospel of the Witches' was reported by Charles Leland in 1899.",
+   "caveat": "Leland's source is disputed; treat the lore as folk tradition rather than proven ancient religion.",
+   "src": [
+    "leland",
+    "hutton_moon"
+   ]
+  },
+  {
+   "id": "hermetic",
+   "name": "Hermetic and ceremonial magic",
+   "where": "Renaissance to the Golden Dawn",
+   "line": "The planetary scheme of days, hours, metals and spirits, and the four elements tied to the quarters, as the Renaissance magicians and the Golden Dawn had them.",
+   "caveat": "Learned, book-based magic: the planetary days and elements here come from this line, not from village witchcraft.",
+   "src": [
+    "agrippa",
+    "golden_dawn",
+    "cafe_astro"
+   ]
+  }
+ ]
+}
