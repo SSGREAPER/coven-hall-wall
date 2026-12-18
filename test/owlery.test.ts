@@ -159,8 +159,8 @@ describe('owlery registry and schema', () => {
   test('the registered object has the full contract and filtering it removes its own hooks', () => {
     const registered = MODULES.find((module) => module.id === 'owlery');
     expect(registered).toBe(owlery);
-    expect(registered?.title).toBe('The Owlery');
-    expect(owlery.nav).toEqual({ label: 'The Owlery', glyph: '✉', href: '/owlery', order: 40 });
+    expect(registered?.title).toBe('The Grimoire');
+    expect(owlery.nav).toEqual({ label: 'The Grimoire', glyph: '✉', href: '/owlery', order: 40 });
     expect(navigation().some((entry) => entry.href === '/owlery')).toBe(true);
     expect(owlery.migrations.map((migration) => migration.name)).toEqual([
       'owlery/001_schema.sql',
@@ -1565,8 +1565,8 @@ describe('owlery client surface contract', () => {
       'Home.',
       'Ready to fly.',
       'Away',
-      '— flying your letter to',
-      'An owl is winging its way to you…',
+      ', flying your letter to',
+      'A raven is winging its way to you…',
       "You'll know whose when it lands.",
       'Sealed letters',
       'Break the seal',
@@ -1580,7 +1580,7 @@ describe('owlery client surface contract', () => {
       'still sealed',
       'Opened ',
       'Sent to everyone',
-      'Choose your owl',
+      'Choose your raven',
       'And her name?',
       'She will carry every letter you ever send. Choose well.',
       "She's mine ❧",
@@ -1682,7 +1682,7 @@ describe('owlery client surface contract', () => {
       '🎙 Voice',
       '🎙 Your voice rides along ·',
       'Mommy and Daddy can read the post.',
-      'That is the house rule, said out loud — the owls keep everything else to themselves.',
+      'That is the house rule, said out loud. The ravens keep everything else to themselves.',
       'Give it to',
       'takes somewhere between two and ten minutes. She has her ways.',
     ]) {
@@ -1905,10 +1905,10 @@ describe('owlery client surface contract', () => {
 
     expect(panel).toContain('<WallPost key="post" post={blocks.owlery} />,');
     expect(panel).toContain('The post');
-    expect(panel).toContain('An owl is winging its way to {flight.to}…');
+    expect(panel).toContain('A raven is winging its way to {flight.to}…');
     expect(panel).toContain('post.broadcasts.map');
     expect(panel).toContain('<LayeredLetter');
-    expect(panel).toContain('Sealed letters stay sealed. The wall only ever knows that an owl flew.');
+    expect(panel).toContain('Sealed letters stay sealed. The wall only ever knows that a raven flew.');
     // Its approved position: one tap from the home board, behind THE DAY; since 2026-11-22 the home board also
     // carries the family's note from this block (run ISA wall-kit F6, mockup beats-1-home).
     expect(contract).toContain("owlery: ['home', 'day'],");
