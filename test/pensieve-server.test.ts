@@ -227,7 +227,8 @@ describe('F1 · the Immich door (C9, C10, C11)', () => {
   test('C11: with either variable unset the module is dormant: one line, no timer, no request, not_connected everywhere', async () => {
     const halves: Record<string, string>[] = [{}, { BURROW_IMMICH_URL: 'http://127.0.0.1:9' }, { BURROW_IMMICH_KEY: KEY }];
     for (const env of halves) {
-      const h = house({ connected: false, env });
+      // Disable the unrelated Open-Meteo fallback for this no-network test.
+      const h = house({ connected: false, env: { BURROW_WEATHER_ENTITY: 'weather.test', ...env } });
       const realFetch = globalThis.fetch;
       let requests = 0;
       globalThis.fetch = (async (...args: Parameters<typeof fetch>) => { requests++; return realFetch(...args); }) as typeof fetch;
