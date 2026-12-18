@@ -118,7 +118,7 @@ describe('The Calendar registers, and unregisters, cleanly', () => {
     expect(calendar.id).toBe('calendar');
     expect(calendar.title).toBe('The Calendar');
     expect(calendar.nav).toEqual({
-      label: 'The Calendar',
+      label: 'The Almanac',
       glyph: '🗓',
       href: '/calendar',
       order: 18,
@@ -506,7 +506,12 @@ describe('the range route refuses what it cannot answer', () => {
     const okBody = await ok.json();
     expect(okBody.from).toBe('2026-08-01');
     expect(okBody.to).toBe('2026-10-01');
-    expect(okBody.events).toEqual([]);
+    // The offline Coven Hall calendar includes built-in holidays and observances.
+    expect(okBody.events).toContainEqual(expect.objectContaining({
+      id: 'holiday-2026-08-04-coast-guard-birthday', all_day: true, feed: 'family',
+    }));
+    expect(okBody.events.every((event: { days: string[] }) =>
+      event.days.some(day => day >= okBody.from && day <= okBody.to))).toBe(true);
 
     const cases = [
       'from=2026-08-01&to=2026-10-02', // 63 days

@@ -114,12 +114,12 @@ function thisYear(today: string): number {
 }
 
 describe('F0 · registry and family-only (C1, C2, C3)', () => {
-  test('C1: pensieve is one registry entry at index 5, between music and tasks', () => {
+  test('C1: pensieve is one registry entry between music and tasks', () => {
     expect(MODULES.filter((m) => m.id === 'pensieve')).toEqual([pensieve]);
-    expect(MODULES[4]!.id).toBe('music');
-    expect(MODULES[5]).toBe(pensieve);
-    expect(MODULES[6]!.id).toBe('tasks');
-    expect(MODULES[7]!.id).toBe('map');
+    const index = MODULES.indexOf(pensieve);
+    expect(MODULES[index - 1]!.id).toBe('music');
+    expect(MODULES[index + 1]!.id).toBe('tasks');
+    expect(MODULES[index + 2]!.id).toBe('map');
   });
 
   test('ISC-42 shape: removing the registry line removes nav, schema, routes, widget, panel and export', () => {
@@ -143,7 +143,7 @@ describe('F0 · registry and family-only (C1, C2, C3)', () => {
     const h = await synced();
     for (const who of ['Alex', 'Nora']) {
       const session = await h.json('/api/session', who);
-      expect(session.body.nav).toContainEqual({ label: 'Pensieve', glyph: '🌀', href: '/pensieve', order: 77 });
+      expect(session.body.nav).toContainEqual({ label: 'Scrying Mirror', glyph: '🌀', href: '/pensieve', order: 77 });
       const home = await h.json('/api/home', who);
       expect(home.body.widgets.pensieve.status).toBe('ok');
     }
@@ -227,7 +227,8 @@ describe('F1 · the Immich door (C9, C10, C11)', () => {
   test('C11: with either variable unset the module is dormant: one line, no timer, no request, not_connected everywhere', async () => {
     const halves: Record<string, string>[] = [{}, { BURROW_IMMICH_URL: 'http://127.0.0.1:9' }, { BURROW_IMMICH_KEY: KEY }];
     for (const env of halves) {
-      const h = house({ connected: false, env });
+      // Disable the unrelated Open-Meteo fallback for this no-network test.
+      const h = house({ connected: false, env: { BURROW_WEATHER_ENTITY: 'weather.test', ...env } });
       const realFetch = globalThis.fetch;
       let requests = 0;
       globalThis.fetch = (async (...args: Parameters<typeof fetch>) => { requests++; return realFetch(...args); }) as typeof fetch;

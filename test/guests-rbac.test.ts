@@ -21,15 +21,15 @@ const offlineWebSocket = class {
 
 const MEMBER_NAV = [
   { label: 'Home', glyph: '🏠', href: '/', order: 10 },
-  { label: 'The Calendar', glyph: '🗓', href: '/calendar', order: 18 },
-  { label: 'Remembrall', glyph: '📖', href: '/remembrall', order: 20 },
-  { label: 'The Owlery', glyph: '✉', href: '/owlery', order: 40 },
-  { label: "Marauder's Map", glyph: '🗺', href: '/map', order: 60 },
+  { label: 'The Almanac', glyph: '🗓', href: '/calendar', order: 18 },
+  { label: 'The Grimoire', glyph: '✉', href: '/owlery', order: 40 },
+  { label: 'War Map', glyph: '🗺', href: '/map', order: 60 },
   { label: 'Music', glyph: '♫', href: '/music', order: 61 },
-  { label: 'Tasks', glyph: '✅', href: '/tasks', order: 72 },
-  { label: 'Groceries', glyph: '🧺', href: '/grocery', order: 74 },
-  { label: 'Pensieve', glyph: '🌀', href: '/pensieve', order: 77 },
-  { label: 'Family', glyph: '🃏', href: '/family', order: 90 },
+  { label: 'Moon & Stars', glyph: '🌙', href: '/coven', order: 62 },
+  { label: 'Quests', glyph: '✅', href: '/tasks', order: 72 },
+  { label: 'Larder & Feast', glyph: '🧺', href: '/grocery', order: 74 },
+  { label: 'Scrying Mirror', glyph: '🌀', href: '/pensieve', order: 77 },
+  { label: 'The Coven', glyph: '🃏', href: '/family', order: 90 },
 ];
 
 const EVERYDAY_SEASON = { name: 'base', theme: 'base' };
@@ -40,13 +40,11 @@ const BRANDING = {
 };
 
 const MEMBER_WIDGETS = {
-  scriptorium: {
-    due: 0,
-    mastered: 0,
-    studied_today: { reviews: 0, minutes: 0 },
-    decks: [],
-    verses: 0,
-  },
+  coven: expect.objectContaining({
+    day: expect.stringMatching(/^\d{4}-\d{2}-\d{2}$/),
+    moon: expect.objectContaining({ name: expect.any(String), illumination: expect.any(Number) }),
+    restock: expect.any(Number),
+  }),
   owlery: { sealed: 0 },
   map: { candles: 0, quiet: true },
   music: { room: null },
@@ -245,7 +243,7 @@ describe('guest RBAC and Keeper API', () => {
       },
       nav: [
         { label: 'Home', glyph: '🏠', href: '/', order: 10 },
-        { label: "Marauder's Map", glyph: '🗺', href: '/map', order: 60 },
+        { label: 'War Map', glyph: '🗺', href: '/map', order: 60 },
       ],
       season: EVERYDAY_SEASON,
       branding: BRANDING,
@@ -256,7 +254,7 @@ describe('guest RBAC and Keeper API', () => {
     expect(await home.json()).toEqual({
       nav: [
         { label: 'Home', glyph: '🏠', href: '/', order: 10 },
-        { label: "Marauder's Map", glyph: '🗺', href: '/map', order: 60 },
+        { label: 'War Map', glyph: '🗺', href: '/map', order: 60 },
       ],
       widgets: { map: { candles: 0, quiet: true } },
     });
@@ -282,7 +280,7 @@ describe('guest RBAC and Keeper API', () => {
 
     for (const path of [
       '/api/m/owlery/mailbox',
-      '/api/m/scriptorium/queue',
+      '/api/m/coven/omens',
       '/api/admin/people',
     ]) {
       expect((await app.fetch(request(path, { cookie: guestCookie }))).status).toBe(403);

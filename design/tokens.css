@@ -537,3 +537,11 @@
   --el-earth: #7f9461; --el-air: #bcc6cf; --el-fire: #e5484d; --el-water: #6f93b0; --el-spirit: #d9cdb6;
   --smoke: #d9d0d0;
 }
+
+/* Wall quip accents are independent of the signed-in viewer's personal theme. */
+:root {
+  --wall-quip-daddy-edge: #8d949b;
+  --wall-quip-daddy-label: #c9ced4;
+  --wall-quip-littleone-edge: #e04fae;
+  --wall-quip-littleone-label: #ff8fca;
+}
