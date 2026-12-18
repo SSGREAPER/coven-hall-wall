@@ -219,7 +219,7 @@ describe('The Calendar — the month page', () => {
     expect(grid.weeks).toHaveLength(5);
     expect(grid.weeks.flat()).toHaveLength(35);
     expect(monthTitle({ year: 2026, month: 10 })).toBe('November 2026');
-    expect(html).toContain('>The Calendar<');
+    expect(html).toContain('>The Almanac<');
     expect(html).toContain('>November 2026<');
     expect(html.match(/data-cal-day="/g) ?? []).toHaveLength(35);
     expect(html).toContain('>Sun</span>');
@@ -490,7 +490,7 @@ describe("The Calendar — the Keeper's desk", () => {
     ]));
 
     expect(html.length).toBeGreaterThan(0);
-    expect(html).toContain('>The Calendar<');
+    expect(html).toContain('>The Almanac<');
     expect(html).toContain('data-feed="family"');
     expect(html).toContain('data-feed="work"');
     expect(html).toContain('>Dad · work</h3>');
@@ -576,8 +576,8 @@ describe('The Calendar leaves the rest of the Burrow alone', () => {
     expect(app).toContain("import './calendar.css';");
     expect(screen).toContain("go('/calendar/keeper')");
     // The family name lives in the masthead only.
-    expect(screen).toContain('title="The Calendar"');
-    expect(keeper).toContain('title="The Calendar"');
+    expect(screen).toContain('title="The Almanac"');
+    expect(keeper).toContain('title="The Almanac"');
     expect(css).toContain('.cal-page');
     for (const text of corpus) {
       expect(text).not.toMatch(/["'`]\/calender/i);
