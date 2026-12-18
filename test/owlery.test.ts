@@ -1761,7 +1761,7 @@ describe('owlery client surface contract', () => {
     expect(source).toContain('The parchment is full. This letter is ready to fly.');
     expect(source).toContain('requestingVoice');
     expect(source).toContain('Asking for the microphone…');
-    expect(source).toContain('your microphone did not open — please ask a grown-up to check it');
+    expect(source).toContain('your microphone did not open. Please ask a grown-up to check it');
     expect(source).toContain('const draftLocked = pending || sentAwaitingMailbox;');
     expect(source).toContain("tabIndex={tool === 'write' && !draftLocked ? 0 : -1}");
     expect(source).toContain("tabIndex={tool === 'draw' && !draftLocked ? 0 : -1}");
